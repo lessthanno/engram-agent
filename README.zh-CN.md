@@ -16,6 +16,8 @@
 
 </div>
 
+维护者 [肖子浩（Zihao Xiao / Haozi）](https://lessthanno.github.io/zh/) · AI 工程师 · [日本語プロフィール](https://lessthanno.github.io/ja/)
+
 ---
 
 ## 有无 Engram 的对比

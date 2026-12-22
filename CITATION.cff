@@ -3,7 +3,10 @@ message: "If you reference Engram, please cite it as below."
 title: "Engram: Behavioral Memory for AI Tools"
 type: software
 authors:
-  - alias: lessthanno
+  - family-names: Xiao
+    given-names: Zihao
+    alias: lessthanno
+    website: https://lessthanno.github.io/
 url: "https://github.com/lessthanno/engram-agent"
 repository-code: "https://github.com/lessthanno/engram-agent"
 license: MIT
