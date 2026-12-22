@@ -16,7 +16,7 @@
 
 </div>
 
-维护者 [肖子浩（Zihao Xiao / Haozi）](https://lessthanno.github.io/zh/) · AI 工程师 · [日本語プロフィール](https://lessthanno.github.io/ja/)
+维护者 [肖子浩（Zihao Xiao / Haozi）](https://xiaozihao.github.io/zh/) · AI 工程师 · [日本語プロフィール](https://xiaozihao.github.io/ja/)
 
 ---
 

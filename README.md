@@ -12,7 +12,7 @@
 
 </div>
 
-Maintained by [Zihao Xiao (肖子浩 / Haozi)](https://lessthanno.github.io/) · AI Engineer · [日本語プロフィール](https://lessthanno.github.io/ja/)
+Maintained by [Zihao Xiao (肖子浩 / Haozi)](https://xiaozihao.github.io/) · AI Engineer · [日本語プロフィール](https://xiaozihao.github.io/ja/)
 
 <p align="center">
   <img src="docs/demo-static.svg" alt="Engram weekly behavior report" width="720">
